@@ -1,0 +1,36 @@
+<?= $this->extend('layouts/main') ?>
+
+<?= $this->section('title') ?>
+Crear Producto
+<?= $this->endSection() ?>
+
+<?= $this->section('content') ?>
+<h1 class="mb-4">➕ Crear Producto</h1>
+
+<form method="post" action="/productos/guardar" class="card p-4 shadow">
+  <?= csrf_field() ?>
+  <div class="mb-3">
+    <label class="form-label">Nombre</label>
+    <input type="text" name="nombre" class="form-control" required>
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Descripción</label>
+    <textarea name="descripcion" class="form-control" rows="3"></textarea>
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Precio</label>
+    <input type="number" step="0.01" name="precio" class="form-control" required>
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Stock</label>
+    <input type="number" name="stock" class="form-control" required>
+  </div>
+  <button type="submit" class="btn btn-success">Guardar</button>
+  <a href="/productos" class="btn btn-secondary">Cancelar</a>
+</form>
+<?= $this->endSection() ?>
+
+
+
+
+

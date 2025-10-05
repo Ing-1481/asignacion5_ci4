@@ -1,0 +1,10 @@
+# Ignorar configuraciones locales
+.env
+/writable/*
+/tests/*
+/system/*
+
+# Archivos de IDE y sistema
+.vscode/
+*.log
+Thumbs.db
